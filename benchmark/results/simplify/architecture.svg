@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="170" viewBox="0 0 720 170" role="img" aria-labelledby="title" font-family="Helvetica, Arial, sans-serif" text-anchor="middle">
+  <title id="title">The browser calls the API over HTTPS, the API queries the database over SQL</title>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#475569"/>
+    </marker>
+  </defs>
+  <rect width="720" height="170" fill="#ffffff"/>
+  <g fill="#f1f5f9" stroke="#475569" stroke-width="2">
+    <rect x="40" y="40" width="160" height="90" rx="8"/>
+    <rect x="280" y="40" width="160" height="90" rx="8"/>
+    <rect x="520" y="40" width="160" height="90" rx="8"/>
+  </g>
+  <g font-size="20" font-weight="bold" fill="#1e293b">
+    <text x="120" y="92">Browser</text>
+    <text x="360" y="92">API</text>
+    <text x="600" y="92">Database</text>
+  </g>
+  <g stroke="#475569" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M200 85 H278"/>
+    <path d="M440 85 H518"/>
+  </g>
+  <g font-size="14" fill="#334155">
+    <text x="239" y="75">HTTPS</text>
+    <text x="479" y="75">SQL</text>
+  </g>
+</svg>

@@ -1,0 +1,31 @@
+name: Bad cut
+description: The skill removed something essential, or left something useless
+labels: [bug]
+body:
+  - type: textarea
+    id: command
+    attributes:
+      label: Command and original request
+      placeholder: /perfect src/file.py. Original request…
+    validations:
+      required: true
+  - type: textarea
+    id: before
+    attributes:
+      label: Before
+      description: Remove any private data. For a security problem, follow SECURITY.md instead.
+    validations:
+      required: true
+  - type: textarea
+    id: after
+    attributes:
+      label: After, and what is wrong
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Agent and model
+      placeholder: Claude Code, Opus 5.6
+    validations:
+      required: true

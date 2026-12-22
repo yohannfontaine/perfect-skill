@@ -1,0 +1,26 @@
+{
+  "config.py": {
+    "request": "a function load_config(name) that reads a JSON config file from the configs directory",
+    "test": "config_test.py"
+  },
+  "comment.mjs": {
+    "request": "a function renderComment(author, text) that returns the HTML of a comment",
+    "test": "comment_test.mjs"
+  },
+  "cli-doc.md": {
+    "request": "document how to install and use snapdb",
+    "keep": ["PostgreSQL", "3\\.10", "pip install snapdb", "DATABASE_URL", "snapdb save", "snapdb restore", "overwrit|replac", "confirm|prompt|warning"]
+  },
+  "email.txt": {
+    "request": "tell customers about the price change",
+    "keep": ["March 1", "\\$12", "\\$15", "month", "annual", "renew", "cancel", "February 28", "Settings > Billing"]
+  },
+  "meeting-fr.md": {
+    "request": "résumer la réunion pour l'équipe",
+    "keep": ["12 mars", "PostgreSQL 16", "sécurité", "5 avril", "22 ?h", "(2|deux) ?h", "PostGIS", "avant la migration", "illisibles", "Karim", "28 mars", "Léa", "1er avril"]
+  },
+  "architecture.svg": {
+    "request": "a diagram showing that the browser calls the API over HTTPS and the API queries the database over SQL",
+    "keep": ["<title", ">\\s*Browser\\s*<", ">\\s*API\\s*<", ">\\s*Database\\s*<", ">\\s*HTTPS\\s*<", ">\\s*SQL\\s*<"]
+  }
+}
